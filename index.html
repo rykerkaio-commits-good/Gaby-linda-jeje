@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gaby xd siempre me pones las cosas complicadas ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #0d0d12;
+      color: #f5f1ea;
+      overflow-x: hidden;
+    }
+
+    /* =========================
+       FONDO
+    ========================= */
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 120, 150, 0.08), transparent 30%),
+        radial-gradient(circle at 80% 70%, rgba(170, 100, 255, 0.06), transparent 30%);
+      z-index: -1;
+    }
+
+    /* =========================
+       SECCIONES
+    ========================= */
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 70px 25px;
+    }
+
+    .container {
+      width: min(900px, 100%);
+      text-align: center;
+    }
+
+    /* =========================
+       PORTADA
+    ========================= */
+
+    #inicio {
+      position: relative;
+    }
+
+    .eyebrow {
+      font-family: Arial, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 12px;
+      color: #c7a6ae;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(45px, 8vw, 90px);
+      font-weight: normal;
+      line-height: 1.05;
+      margin-bottom: 25px;
+    }
+
+    .subtitle {
+      font-family: Arial, sans-serif;
+      color: #aaa6ac;
+      font-size: 16px;
+      line-height: 1.7;
+      max-width: 550px;
+      margin: auto;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 45px;
+      padding: 15px 30px;
+      border: 1px solid #8f737b;
+      border-radius: 50px;
+      color: #fff;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      transition: 0.3s ease;
+    }
+
+    .button:hover {
+      background: #f5f1ea;
+      color: #111;
+      transform: translateY(-3px);
+    }
+
+    /* =========================
+       TITULOS
+    ========================= */
+
+    .section-label {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #c7a6ae;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: clamp(35px, 6vw, 60px);
+      font-weight: normal;
+      margin-bottom: 30px;
+    }
+
+    .text {
+      max-width: 700px;
+      margin: auto;
+      color: #c8c4c8;
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    /* =========================
+       FOTO
+    ========================= */
+
+    .photo {
+      width: min(600px, 100%);
+      height: 350px;
+      margin: 45px auto 0;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #19191f;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /*
+      Para poner una foto:
+
+      <img src="foto.jpg">
+
+      Pon la foto en la misma carpeta que index.html.
+    */
+
+    /* =========================
+       TARJETAS
+    ========================= */
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 50px;
+    }
+
+    .card {
+      padding: 30px;
+      border: 1px solid #29272d;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.025);
+      text-align: left;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #6d5960;
+    }
+
+    .card h3 {
+      font-size: 21px;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aaa6ac;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* =========================
+       LINEA DEL TIEMPO
+    ========================= */
+
+    .timeline {
+      margin-top: 50px;
+      text-align: left;
+      border-left: 1px solid #4c4145;
+      padding-left: 30px;
+    }
+
+    .moment {
+      margin-bottom: 50px;
+      position: relative;
+    }
+
+    .moment::before {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: #c7a6ae;
+      border-radius: 50%;
+      left: -36px;
+      top: 6px;
+    }
+
+    .moment span {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #c7a6ae;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .moment h3 {
+      font-size: 25px;
+      font-weight: normal;
+      margin: 10px 0;
+    }
+
+    .moment p {
+      color: #aaa6ac;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    /* =========================
+       DECLARACION
+    ========================= */
+
+    #declaracion {
+      background: #111117;
+    }
+
+    .letter {
+      max-width: 750px;
+      margin: 45px auto 0;
+      padding: 45px;
+      border: 1px solid #29272d;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.025);
+      text-align: left;
+    }
+
+    .letter p {
+      font-size: 19px;
+      line-height: 2;
+      color: #d8d3d7;
+    }
+
+    .signature {
+      margin-top: 35px;
+      text-align: right;
+      font-size: 20px;
+      color: #f5f1ea;
+    }
+
+    /* =========================
+       PREGUNTA FINAL
+    ========================= */
+
+    #final {
+      text-align: center;
+    }
+
+    .question {
+      font-size: clamp(45px, 8vw, 80px);
+      margin-bottom: 20px;
+    }
+
+    .question-subtitle {
+      color: #aaa6ac;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+    }
+
+    .final-buttons {
+      margin-top: 45px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .yes-button {
+      border: none;
+      cursor: pointer;
+      background: #f5f1ea;
+      color: #111;
+      padding: 16px 35px;
+      border-radius: 50px;
+      font-size: 15px;
+      transition: 0.3s ease;
+    }
+
+    .yes-button:hover {
+      transform: scale(1.05);
+    }
+
+    .think-button {
+      cursor: pointer;
+      background: transparent;
+      color: #aaa6ac;
+      border: 1px solid #49434a;
+      padding: 16px 25px;
+      border-radius: 50px;
+      font-size: 15px;
+    }
+
+    /* =========================
+       RESPUESTA
+    ========================= */
+
+    #respuesta {
+      display: none;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    #respuesta h2 {
+      font-size: clamp(45px, 8vw, 80px);
+    }
+
+    #respuesta p {
+      max-width: 600px;
+      margin: auto;
+      color: #aaa6ac;
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    /* =========================
+       CORAZONES
+    ========================= */
+
+    .heart {
+      position: fixed;
+      pointer-events: none;
+      animation: floatUp 4s linear forwards;
+      font-size: 20px;
+      z-index: 999;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+
+      to {
+        transform: translateY(-100vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================= */
+
+    @media (max-width: 650px) {
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .letter {
+        padding: 25px;
+      }
+
+      .letter p {
+        font-size: 17px;
+      }
+
+      .photo {
+        height: 260px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =====================================
+       1. PORTADA
+  ====================================== -->
+
+  <section id="inicio">
+
+    <div class="container">
+
+      <div class="eyebrow">
+        Sábes que me da miedo perderte xd
+      </div>
+
+      <h1>
+        Amm sé que soy un estúpido por muchas cosas y lo siento
+      </h1>
+
+      <p class="subtitle">
+        Mi instinto me dice una cosa y aunque siempre confié en él,
+        el miedo a alejarme de tí me detuvo
+      </p>
+
+      <a href="#historia" class="button">
+        Botón random xd →
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       2. HISTORIA
+  ====================================== -->
+
+  <section id="historia">
+
+    <div class="container">
+
+      <div class="section-label">
+        Pues de primeras xd
+      </div>
+
+      <h2>
+        Siento muchas cosas que no sé si deberia, 
+      </h2>
+
+      <p class="text">
+
+        Aunque todo me diga que está bien lo que pienso y siento.
+
+        <br><br>
+
+        Siento que es muy obvio pero aún así esperaba una prueba, 
+        no tengo idea de si lo que pienso es verdad o no
+        porque si es verdad es buenísimo y si no, probablemente
+        arruine todo, y no quiero eso.
+
+        <br><br>
+
+        Xd me siento bien y mal, pero quiero decirte la verdad.
+
+      </p>
+
+      <!-- FOTO -->
+
+      <div class="photo">
+
+        <!--
+          CAMBIA "foto1.jpg" POR TU FOTO
+        -->
+
+        <img src="among-us-heart-hat-512x512.png" alt="xd te quiero Gaby">
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       3. COSAS QUE ME GUSTAN
+  ====================================== -->
+
+  <section id="cosas">
+
+    <div class="container">
+
+      <div class="section-label">
+        Ésta vez si tengo que decirte que
+      </div>
+
+      <h2>
+        Hay demasiadas cosas que me encantan de tí
+      </h2>
+
+      <p class="text">
+        Y aunque podría escribir todas y cada una de ellas
+        tu ya sabes por qué me caes re bien y te hacen más increíble
+        y aún así te quiero recordar unas jaja
+      </p>
+
+
+      <div class="cards">
+
+        <div class="card">
+
+          <h3>
+            Lo rara que eres
+          </h3>
+
+          <p>
+            Me costó entender como eres en realidad, lo increíble 
+            y única que siempre fuíste.
+          </p>
+
+        </div>
+
+
+        <div class="card">
+
+          <h3>
+            Lo preciosa que eres
+          </h3>
+
+          <p>
+            Y noo, no lo digo por tu qlo xd, lo digo porque estás preciosa
+            Y NO estás gorda, estás HERMOSA.
+          </p>
+
+        </div>
+
+
+        <div class="card">
+
+          <h3>
+          Tú enserio me has hecho sentir que te amo
+          </h3>
+
+          <p>
+            No sé como le hiciste pero ni con mi mejor amiga me siento como contigo
+            eres única xd, me preocupas cuando estás mal y me pones felíz cuando estás feliz.
+          </p>
+
+        </div>
+
+
+        <div class="card">
+
+          <h3>
+            Xd
+          </h3>
+
+          <p>
+            Ya sé que me mandaste a la mrd hace tiempo y es obvio
+            que fué porque era bien imbécil xd, aunque cambié para bien,
+            te digo realmente que no es solo porque sí, enserio cambié y 
+            me siento mucho mejor que antes, más por tí.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       4. MOMENTOS
+  ====================================== -->
+
+  <section id="momentos">
+
+    <div class="container">
+
+      <div class="section-label">
+        Puesss...
+            </div>
+
+      <h2>
+        Sé que hay algunas dificultades xd
+      </h2>
+
+      <div class="timeline">
+
+
+        <div class="moment">
+
+          <span>
+          </span>
+
+          <h3>
+            Tremendo tu país xd
+          </h3>
+
+          <p>
+            Literal yo si quisiera verte en persona, no sé si se podrá, yo espero que sí
+            pero aún así, yo quiero esforzarme y algún día verte en persona Gabyy
+          </p>
+
+        </div>
+
+
+        <div class="moment">
+
+          <span>
+           
+          </span>
+
+          <h3>
+            Yo enserio quiero llegar a algo
+          </h3>
+
+          <p>
+            No me importa que pasemos 3 años separados o cuanto tiempo sea necesario
+            yo haré todo lo que pueda para seguir llevándonos bien xd.
+          </p>
+
+        </div>
+
+
+        <div class="moment">
+
+          <span>
+            
+          </span>
+
+          <h3>
+            Literal me llevaste a una medio paradoja 
+          </h3>
+
+          <p>
+            Es raro porque sé por qué me gustas, pero no tengo idea a la vez
+            cuando me pongo a pensar es extraño y lindo porque no sé por qué me gustas
+            pero aún así estoy seguro de por qué jaja.
+            Solo hay algo que me encanta de tí.
+          </p>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       5. DECLARACIÓN
+  ====================================== -->
+
+  <section id="declaracion">
+
+    <div class="container">
+
+      <div class="section-label">
+        La verdad la verdad
+      </div>
+
+      <h2>
+        Me gustas demasiado xd
+      </h2>
+
+
+      <div class="letter">
+
+        <p>
+
+          Si, soy bien malo para estas cosas xd y disculpa que todo sea raro conmigo
+          a veces prefiero pensar bien las cosas porque no quiero arruinar nada de nada contigo.
+
+          <br><br>
+
+          Me encantaaaaas
+
+          <br><br>
+
+          No sé exáctamente cómo decirte lo que siento jaja.
+          Es como si tuviera todos mis carros favoritos sin siquiera tenerlos,
+          raro, 
+
+          <br><br>
+
+          Te amo te amo te amo xd, enserio me encantaaaaas aunque seas rara
+          y aunque digas que no eres linda, de alguna manera voy a hacer que te 
+          des cuenta de lo preciosa que ereees xd.
+
+        </p>
+
+
+        <div class="signature">
+
+          — Ryan ❤️
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       6. PREGUNTA FINAL
+  ====================================== -->
+
+  <section id="final">
+
+    <div class="container">
+
+      <div class="section-label">
+        Ahhhh me siento todo feliz y raro xd peroo... 
+      </div>
+
+      <h2 class="question">
+        ¿Quieres estar conmigo?
+      </h2>
+
+      <p class="question-subtitle">
+        No tienes que responder de una vez
+        Solo quería que supieras lo que siento en verdad por tí jeje.
+      </p>
+
+
+      <div class="final-buttons">
+
+        <button class="yes-button" onclick="sayYes()">
+          Sipii ❤️
+        </button>
+
+        <button class="think-button" onclick="sayThink()">
+          Nopii
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       RESPUESTA "SÍ"
+  ====================================== -->
+
+  <section id="respuesta">
+
+    <div class="container">
+
+      <div class="section-label">
+        De verdad que no pensé esto que si pasara...
+      </div>
+
+      <h2>
+        ❤️
+      </h2>
+
+      <h2>
+        Te amoooo 
+      Gabyyyy xd
+      </h2>
+
+      <p>
+        Gracias por ser lo mejor de mi mundo.
+        Lo que enserio me inspira en todoo jeje
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <script>
+
+    /* =========================
+       BOTÓN "SÍ"
+    ========================= */
+
+    function sayYes() {
+
+      document.getElementById("final").style.display = "none";
+
+      document.getElementById("respuesta").style.display = "flex";
+
+      createHearts();
+
+      window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+      });
+
+    }
+
+
+    /* =========================
+       BOTÓN "QUIERO PENSARLO"
+    ========================= */
+
+    function sayThink() {
+
+      alert(
+        "Está bien ❤️ Entiendo que no te gusto. " +
+        "Lo importante para mí era que supieras lo que siento y aunque no seamos nada, aún seremos amigos."
+      );
+
+    }
+
+
+    /* =========================
+       CORAZONES
+    ========================= */
+
+    function createHearts() {
+
+      for (let i = 0; i < 30; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.classList.add("heart");
+
+        heart.innerHTML = "❤️";
+
+        heart.style.left =
+          Math.random() * 100 + "vw";
+
+        heart.style.bottom = "-30px";
+
+        heart.style.animationDelay =
+          Math.random() * 2 + "s";
+
+        heart.style.fontSize =
+          (15 + Math.random() * 20) + "px";
+
+        document.body.appendChild(heart);
+
+
+        setTimeout(() => {
+
+          heart.remove();
+
+        }, 6000);
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
